@@ -1,6 +1,11 @@
 // AI Coworker One-Liner Sprint — entry for
 // make.fun competition u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604
 //
+// Rebuilt in a fresh session begun after the competition opened
+// (round 2 resubmission after the round 1 entry was rejected
+// thinking_in_window: the round 1 bundle carried a parent session
+// that began before the opening).
+//
 // Writes ONE line (1-120 characters) to
 // /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
